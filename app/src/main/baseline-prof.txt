@@ -1,0 +1,13 @@
+# Hand-written baseline profile (merged with the profiles Compose, OkHttp and
+# kotlinx.serialization already ship). ProfileInstaller compiles these classes
+# ahead of time on first launch, so the POS screens do not run interpreted/JIT
+# on low-end devices: smoother first scrolls and faster screen switches.
+HSPLcom/wanqara/posnative/**->**(**)**
+Lcom/wanqara/posnative/**;
+HSPLandroidx/compose/foundation/lazy/**->**(**)**
+HSPLandroidx/compose/foundation/text/**->**(**)**
+HSPLandroidx/compose/material3/**->**(**)**
+HSPLcoil/**->**(**)**
+HSPLokhttp3/**->**(**)**
+HSPLkotlinx/serialization/json/**->**(**)**
+HSPLjava/math/BigDecimal;->**(**)**

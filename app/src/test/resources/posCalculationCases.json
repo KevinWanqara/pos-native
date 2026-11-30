@@ -1,0 +1,555 @@
+[
+  {
+    "name": "case-a-single-15-percent-half-quantity",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "a1b52990-e418-43b5-83d8-15e012781a4a",
+          "name": "CUERO 3",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 0.5,
+        "price": 2.3913043478261,
+        "discount": 0
+      }
+    ],
+    "backend_expected_total": "1.37",
+    "backend_tax_service": {
+      "subtotal": "1.195652173913050",
+      "tip": "0",
+      "tax_amount": "0.179347826086960",
+      "total_unrounded": "1.3749999999999",
+      "total_rounded": "1.37"
+    }
+  },
+  {
+    "name": "case-b-mixed-15-and-0-percent-products",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "a1a506da-d635-4b0a-af09-86448df5d7bd",
+          "name": "CF 15",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 0.8695652173913,
+        "discount": 0
+      },
+      {
+        "product": {
+          "id": "a1a5061d-04fc-461f-a9c2-33e91399b2a5",
+          "name": "CF 0",
+          "taxes": [
+            {
+              "rate": "0.00"
+            }
+          ]
+        },
+        "amount": 2.95,
+        "price": 1.7,
+        "discount": 0
+      }
+    ],
+    "backend_expected_total": "6.02",
+    "backend_tax_service": {
+      "subtotal": "5.8845652173913",
+      "tip": "0",
+      "tax_amount": "0.1304347826087",
+      "total_unrounded": "6.0150000000000",
+      "total_rounded": "6.02"
+    }
+  },
+  {
+    "name": "case-c-copo-flor-5-percent-discount",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "case-c-product-1",
+          "name": "COPO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 3,
+        "price": 0.8695652173913,
+        "discount": 0.1304347826087
+      },
+      {
+        "product": {
+          "id": "case-c-product-2",
+          "name": "FLOR",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 6,
+        "price": 1.0869565217391,
+        "discount": 0.3260869565217
+      }
+    ],
+    "backend_expected_total": "9.97",
+    "backend_tax_service": {
+      "subtotal": "8.6739130434781",
+      "tip": "0",
+      "tax_amount": "1.3010869565217",
+      "total_unrounded": "9.9749999999998",
+      "total_rounded": "9.97"
+    }
+  },
+  {
+    "name": "case-d-three-lines-10-percent-discount",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "case-d-product-1",
+          "name": "PRO1",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 3,
+        "price": 7.8260869565217,
+        "discount": 2.3478260869565
+      },
+      {
+        "product": {
+          "id": "case-d-product-2",
+          "name": "PRO2",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 5.6521739130435,
+        "discount": 0.5652173913044
+      },
+      {
+        "product": {
+          "id": "case-d-product-3",
+          "name": "PRO1",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 6.7391304347826,
+        "discount": 0.6739130434783
+      }
+    ],
+    "backend_expected_total": "37.12",
+    "backend_tax_service": {
+      "subtotal": "32.282608695652",
+      "tip": "0",
+      "tax_amount": "4.8423913043478",
+      "total_unrounded": "37.1249999999998",
+      "total_rounded": "37.12"
+    }
+  },
+  {
+    "name": "case-e-mixed-tax-rates-with-line-discount",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "9f3fef85-ef2c-4de4-9095-33c91ee59594",
+          "name": "AlkaSeltzer Caja X10",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 4.0434782608696,
+        "discount": 0.404347826087,
+        "total": 3.6391304347826
+      },
+      {
+        "product": {
+          "id": "9f33dd30-ec90-4d83-b4b7-01b89239afca",
+          "name": "Aceite LIRA 900ml",
+          "taxes": [
+            {
+              "rate": "0.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 2,
+        "discount": 0,
+        "total": 2
+      },
+      {
+        "product": {
+          "id": "a1b56ee5-5446-4ceb-9baa-f7d7d13b35e5",
+          "name": "ABRILAR EA 575 COMPRIMIDO EFERVECENTE",
+          "taxes": [
+            {
+              "rate": "0.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 0.75,
+        "discount": 0,
+        "total": 0.75
+      }
+    ],
+    "backend_expected_total": "6.93"
+  },
+  {
+    "name": "case-f-three-15-percent-cuero-lines",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "a1b52990-e418-43b5-83d8-15e012781a4a",
+          "name": "CUERO 3",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 0.5,
+        "price": 2.3913043478261,
+        "discount": 0,
+        "total": 1.195652173913
+      },
+      {
+        "product": {
+          "id": "a1b52960-8843-474b-8e0c-36149d482f57",
+          "name": "CUERO 2",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 1.7391304347826,
+        "discount": 0,
+        "total": 1.7391304347826
+      },
+      {
+        "product": {
+          "id": "a1b52928-800d-45ef-b976-b35c669ce291",
+          "name": "CUERO 1",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": 1,
+        "price": 1.304347826087,
+        "discount": 0,
+        "total": 1.304347826087
+      }
+    ],
+    "backend_expected_total": "4.88",
+    "backend_tax_service": {
+      "subtotal": "4.2391304347827",
+      "tip": "0",
+      "tax_amount": "0.6358695652174",
+      "total_unrounded": "4.8750000000001",
+      "total_rounded": "4.88"
+    }
+  },
+  {
+    "name": "case-g-copy-nylon-weighted-15-percent-lines",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "a0d1ee1b-cb75-4d79-ae12-d45413d74515",
+          "name": "COPY NYLON VERDE PERICO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "2.11",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-9aa4-4156-b7c1-ac76782f4c73",
+          "name": "COPY NYLON AMARILLO BANDERA",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "6",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-de47-4f3b-b53b-9fb2bd43239e",
+          "name": "COPY NYLON GRIS OSCURO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "4.16",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-b534-48c7-8e81-d680089c3aae",
+          "name": "COPY NYLON CELESTE",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "5.11",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-9809-4ab7-950b-4bffaba87a30",
+          "name": "COPY NYLON DORADO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "5.27",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-8dd2-4568-968d-96bd61470c24",
+          "name": "COPY NYLON BLANCO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "24",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-959d-4b11-89b5-9df77e960df2",
+          "name": "COPY NYLON AZUL MARIN",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "24.5",
+        "price": "5.6521739130435",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-932d-4d16-a61e-203586539960",
+          "name": "COPY NYLON NEGRO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "23",
+        "price": "5.6521739130435",
+        "discount": "0"
+      }
+    ],
+    "backend_expected_total": "611.98",
+    "backend_tax_service": {
+      "subtotal": "532.15217391305",
+      "tip": "0",
+      "tax_amount": "79.822826086957",
+      "total_unrounded": "611.9750000000070",
+      "total_rounded": "611.98"
+    },
+    "expected_details": [
+      {
+        "index": 7,
+        "total": "130.0000000000005",
+        "taxValue": "19.500000000000078",
+        "taxedTotal": "149.5000000000005"
+      }
+    ]
+  },
+  {
+    "name": "case-elastico-and-copy-nylon-mixed-15-percent",
+    "apply_tip": false,
+    "details": [
+      {
+        "product": {
+          "id": "a126a8cf-44ff-4c70-8586-370582f9e406",
+          "name": "ELASTICO BLANCO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "23",
+        "price": "5.9130434782609",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-8dd2-4568-968d-96bd61470c24",
+          "name": "COPY NYLON BLANCO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "23.7",
+        "price": "5.4347826086957",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0fe1ed2-de25-4569-ad01-ae3609257e4f",
+          "name": "SPANDEX RECUBIERTO POLIESTER BLANCO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "32.1",
+        "price": "3.4782608695652",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0fe1fc8-6271-4e24-9f45-4ea5be93b8d7",
+          "name": "SPANDEX RECUBIERTO POLIESTER NEGRO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "31.4",
+        "price": "3.4782608695652",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-c337-46e0-b2c0-c97dccc99b7d",
+          "name": "COPY NYLON AZUL ELECTRICO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "24.4",
+        "price": "5.4347826086957",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a1c16da4-398c-448f-a96b-50a384c1457e",
+          "name": "ALGODÓN 16/1 GRIS MEDIO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "40",
+        "price": "2.8695652173913",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-959d-4b11-89b5-9df77e960df2",
+          "name": "COPY NYLON AZUL MARIN",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "23.1",
+        "price": "5.4347826086957",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-ac7f-48e2-a03f-cf7cead5ed7b",
+          "name": "COPY NYLON ROJO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "24.1",
+        "price": "5.4347826086957",
+        "discount": "0"
+      },
+      {
+        "product": {
+          "id": "a0d1ee1b-932d-4d16-a61e-203586539960",
+          "name": "COPY NYLON NEGRO",
+          "taxes": [
+            {
+              "rate": "15.00"
+            }
+          ]
+        },
+        "amount": "46.6",
+        "price": "5.4347826086957",
+        "discount": "0"
+      }
+    ],
+    "backend_expected_total": "1429.28",
+    "backend_tax_service": {
+      "subtotal": "1242.8478260869628",
+      "tip": "0",
+      "tax_amount": "186.42717391304439",
+      "total_unrounded": "1429.2749999999998",
+      "total_rounded": "1429.28"
+    }
+  }
+]
